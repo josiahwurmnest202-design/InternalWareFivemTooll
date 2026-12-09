@@ -13,7 +13,7 @@ jobs:
         run: git clone --depth 1 https://github.com/dexyfex/CodeWalker.git CodeWalker
       - uses: microsoft/setup-msbuild@v2
       - name: Build
-        run: msbuild InternalWareFivemTool\InternalWareFivemTool.csproj /restore /p:Configuration=Release
+        run: msbuild InternalWareFivemTool\InternalWareFivemTool.csproj /restore /p:Configuration=Release /nologo /v:quiet /clp:ErrorsOnly
       - uses: actions/upload-artifact@v4
         with:
           name: InternalWareFivemTool
